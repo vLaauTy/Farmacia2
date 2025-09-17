@@ -1,0 +1,14 @@
+{
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Spring Boot-FarmaciaApplication<Farmacia>",
+            "request": "launch",
+            "cwd": "${workspaceFolder}",
+            "mainClass": "Farmacia.Farmacia.FarmaciaApplication",
+            "projectName": "Farmacia",
+            "args": "",
+            "envFile": "${workspaceFolder}/.env"
+        }
+    ]
+}
